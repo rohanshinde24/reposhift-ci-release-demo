@@ -19,7 +19,7 @@ setup(
     license=about['__license__'],
     packages=[about['__title__']],
     python_requires='>=3.5',
-    install_requires=['PyGithub>=1.42', 'requests>=2.20.0'],
+    install_requires=['PyGithub>=1.42', 'requests>=2.20.0', 'urllib3>=1.26.7,<3'],
     entry_points={
         'console_scripts': ['{}={}.__main__:main'.format(about['__title__'].replace('_', '-'), about['__title__'])],
     },
